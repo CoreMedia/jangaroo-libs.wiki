@@ -37,6 +37,6 @@ AS3 API for Ext JS 3.2.1
 
 Ext Core 3.0
 
-# CKEditor
+# ckeditor
 
 CKEditor 3.4
