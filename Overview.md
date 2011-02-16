@@ -25,16 +25,18 @@ FlexUnit 0.9, ported to Jangaroo (not much changed) plus a text XML runner to fe
 
 # Ext JS
 
+## ext-js
+
 Ext JS 3.2.1
 
-** ext-as
+## ext-as
 
 AS3 API for Ext JS 3.2.1
 
-** ext-core
+## ext-core
 
-** ext-all
+Ext Core 3.0
 
-* CKEditor:
+# CKEditor
 
-* * ckeditor
+CKEditor 3.4
