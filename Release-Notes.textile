@@ -1,0 +1,18 @@
+*Version 0.8.5*
+
+Uses Jangaroo Tools 0.8.3
+
+* *ext-as:* fix: declarative action inside a component with @itemId@ no longer loses @itemId@
+
+*Version 0.8.4*
+
+Uses Jangaroo Tools 0.8.3
+
+* *ext-as:* change: EXML Component attribute @action@ has been renamed to @baseAction@. This is the official name from Ext JS. However, Ext usually does not use this attribute in a constructor config. With the patches provided in @net.jangaroo.ext-as-aliases.js@, using @baseAction@ in a component constructor config actually works like calling the component constructor with the given action as its single parameter, with the advantage of keeping a declarative notion of the component and being able to add component configuration attributes.
+* *ext-as:* fix: several Ext AS API corrections
+* *jooflash:* fix: better implementation of @TextField#defaultTextFormat@ and @TextField#setTextFormat()@. Makes "Jumper" and "MODE" score work.
+* *jooflash:* new: experimental support for embedded text resources (relies on XHR, does not work from local file system!)
+* *jooflash:* fix: several fixes and improvements for @BitmapData#copyPixels()@
+* *jooflash:* fix: @flash.geom.Matrix#scale()@ and @rotate()@ to work as in FlashPlayer, correctly documented "here":http://www.senocular.com/flash/tutorials/transformmatrix/
+* *jangaroo-net:* fix: test failure if assertions are enabled: do not set target path to null in @UriImpl@
+* *jangaroo-net:* change: made all parameters to @URIUtils.create()@ optional
