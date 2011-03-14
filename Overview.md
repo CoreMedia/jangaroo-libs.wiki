@@ -39,7 +39,7 @@ This is needed so that all needed resources (JavaScript files, CSS, PNGs) are co
 
 ## ext-as
 
-An ActionScript 3 (AS3) API for Ext JS 3.2.1. Using this API and the original Ext JS framework (see above), you can write Ext JS rich internet application using the advantages of ActionScript 3 over JavaScript.
+An ActionScript 3 (AS3) API for Ext JS 3.x. Using this API and the original Ext JS framework (see above), you can write Ext JS rich internet application using the advantages of ActionScript 3 over JavaScript.
 
 In Ext AS, AS3 is used instead of JavaScript, and XML is used instead of JSON component specifications.
 Jangaroo comes with a Maven plugin ```ext-xml-maven-plugin```, a compiler that takes a special XML dialect called EXML (defined through an extensible XML Schema) and translates it into Ext AS containing an Ext JS JSON component specification. The advantage of XML over JSON is that XML can be typed, and thus be much better supported by tools. You can validate EXML (and this validates more than pure syntax!) and ask your IDE for element or attribute completion and documentation lookup. The EXML Schema contains the full Ext JS component documentation.
