@@ -34,7 +34,7 @@ This is used in the Jangaroo Maven build process to automatically run unit tests
 
 ## ext-js
 
-A Jangaroo Maven packaging of original [Ext JS](http://extjs.com/products/extjs/) 3.2.1.
+A Jangaroo Maven packaging of original [Ext JS](http://extjs.com/products/extjs/) 3.2.2.
 This is needed so that all needed resources (JavaScript files, CSS, PNGs) are copied to a Jangaroo Ext AS Web application via Jangaroo's Maven build process.
 
 ## ext-as
