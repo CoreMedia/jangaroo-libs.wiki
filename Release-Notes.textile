@@ -1,3 +1,20 @@
+*Version 0.8.6*
+
+Uses Jangaroo Tools 0.8.4
+
+* *ckeditor:* change: update to CKEditor 3.5.2 (revision 6450)
+* *jooflash*: support for several Flash APIs to make Open Flash Chart run:
+** correct size, "growing", rotation of @Graphics@-based objects (@Sprite@, @Shape@)
+** correct fill behavior (queue and fill at once, close path)
+** correct text dimensions (@width="auto"@), font improvements
+** support for ExternalInterface
+** @DisplayObject#buttonMode@ and @useHandCursor@
+** correct @ENTER_FRAME@ event behavior: now fired to all DisplayObjects that add event listener, not only to those on the stage
+** @URLLoader@ throws correct Errors
+** @DisplayObject#filters@, @DropShadowFilter@, @ContextMenu@, @StyleSheet@: dummy implementations that don't throw "unimplemented"
+
+
+
 *Version 0.8.5*
 
 Uses Jangaroo Tools 0.8.3
