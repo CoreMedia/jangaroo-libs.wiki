@@ -1,3 +1,7 @@
+*Version 0.8.8*
+* *ext-as:* fix: enable Jangaroo-consistent Ext JS localization
+* *ckeditor:* change: patch to enable multiple classes on block level elements
+
 *Version 0.8.6*
 
 Uses Jangaroo Tools 0.8.4
