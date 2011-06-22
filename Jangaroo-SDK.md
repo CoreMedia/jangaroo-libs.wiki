@@ -1,6 +1,6 @@
 Upon several requests of people who cannot or do not want to use Maven, we now again provide a stand alone SDK package, containing all you need for Jangaroo development as a single download:
 
-Jangaroo SDK 0.8.8
+[jangaroo-sdk-0.8.8.zip](https://github.com/downloads/CoreMedia/jangaroo-libs/jangaroo-sdk-0.8.8.zip)
 
 Here are step-by-step instructions for getting started with the Jangaroo SDK:
 
