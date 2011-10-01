@@ -1,3 +1,30 @@
+*Version 0.8.12*
+
+09/30/2011
+
+Using Jangaroo Tools 0.8.7
+
+* *ext-as*: fix: correct @xtype@s of list columns; grid columns now use new EXML type @gctype@ and register correctly (no longer register as components).
+* *ext-as*: provide function "meta"-functions through new Ext JS utility API @ext.util.Functions@ that replaces Ext AS specific @ext.util.FunctionUtil@.
+
+*Version 0.8.11*
+
+* *jangaroo-browser*: Added @Window.INSTANCE@ as an alternative for accessing top-level @window@, i.e. when this would result in a name-clash when @ext.config.window@ is imported.
+* *ext-as*: fix: if a component class was already initialized before the corresponding config class, the xtype was not registered correctly.
+* *ext-as*: fix: in @ext.grid.GridPanel@, removed property @sm@, a config short-hand for @selModel@ which is actually _not_ applied from config object to component.
+* *ext-as*: fix: added missing xtype for @component@. The missing annotation resulted in the nasty behavior that @<component>@ EXML elements were created early (@new ext.Component(new ext.config.component(...))@).
+* *ext-as*: fix: Repaired ASDoc generation, which was broken in 0.8.10.
+* *ext-as*: fix: Action config did not override component defaults like @disabled = false@.
+* *ext-as*: fix: Added missing @Store@ config property @fields@.
+* *sencha-touch-as*: Sencha Touch 1.0.3 as a new Jangaroo library with AS binding.
+
+*Version 0.8.10*
+
+Using Jangaroo Tools 0.8.6
+
+* *ext-as*: change: Simplified @ComponentMgr#create()@ API. The first parameter can be an untyped JSON object again (instead of a @ext.config.component@), and the second parameter @defaultType@ is now optional, since it is only used when the config object contains no xtype, anyway.
+
+
 *Version 0.8.9*
 
 Uses Jangaroo Tools 0.8.5
