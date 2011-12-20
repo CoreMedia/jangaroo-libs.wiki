@@ -1,3 +1,29 @@
+*Version 0.9.7*
+
+12/20/2011
+
+Using Jangaroo Tools 0.9.7
+
+* *ext-as*: fix: at runtime, an @Ext.grid.GridPanel@ has no @columns@ property; removed from API
+* *ext-as*: fix: repaired @ext.form.CompositeField@: added missing property @items@ to API and made it an @xtype@
+* *ext-as*: fix: corrected API for all stores and their config classes
+* *joounit*: fix: use phantom.js "page runner" as default
+* *jooflash*: Nathan Weber contribution:
+** added capture and bubbling event phases
+** adjusted the way that line style is applied to @Graphics@
+** add @mouseChildren@ support
+** added @mouseEnabled@ behavior
+* *soundmanager2*: fix: corrected @*.module.js@ file name, making JS code load again
+
+*Version 0.9.6*
+
+11/21/2011
+
+Using Jangaroo Tools 0.9.6
+
+* *ext-as*: fix: exclude Ext 3.4 class @Ext.grid.ActionColumn@ as long as we are still stuck with Ext 3.2.2
+* *jooflash*: added Flash 10 APIs, mostly without implementation
+
 *Version 0.8.12*
 
 09/30/2011
