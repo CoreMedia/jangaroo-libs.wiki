@@ -1,0 +1,8 @@
+JooUnit integrates with [phantomjs](http://www.phantomjs.org) since version 0.9.0. PhantomJs executes a runner script to preconfigure the jangaroo runtime and to load perform the tests.
+
+| @joo/phantomjs-joo-config.js@ | basic jangaroo configuration and utilities for phantomjs |
+| @joo/phantomjs-joo-runner.js@ | script runner to evaluate the config JSON parameter and run the jangaroo class given as @jooMainClass@ passing the config object to its main method |
+| @joo/phantomjs-joounit-runner.js@ | script runner to evaluate the config JSON parameter and pass it to the main method of
+@net.jangaroo.joounit.runner.PhantomJsRunner@ |
+| @joo/phantomjs-joounit-page-runner@ | script runner to evaluate the config JSON |
+
