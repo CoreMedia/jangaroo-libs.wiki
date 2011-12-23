@@ -28,7 +28,8 @@ In parallel, we are experimenting with compiling the whole open source part of F
 
 [FlexUnit 0.9](http://opensource.adobe.com/wiki/display/flexunit/FlexUnit+0.9+Release+Notes), ported to Jangaroo (very few changes) plus a text XML runner to write the result as XML into the browser document.
 
-This is used in the Jangaroo Maven build process to automatically run unit tests.
+The Jangaroo Maven build process supports running unit tests using [phantomjs](http://www.phantomjs.org/) or [selenium](http://seleniumhq.org/).
+See [the jangaroo-tools wiki](https://github.com/CoreMedia/jangaroo-tools/wiki/Maven-Build-Process) for more details on the maven test integration or [[PhantomJS JooUnit Integration]] for details on our phantomjs/joounit integration.
 
 # Ext JS
 
