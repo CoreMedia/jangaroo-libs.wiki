@@ -1,3 +1,19 @@
+*Version 0.9.9*
+
+01/10/2012
+
+Using Jangaroo Tools 0.9.9
+
+*Version 0.9.8*
+
+01/09/2012
+
+Using Jangaroo Tools 0.9.8
+
+* *jooflash*: fix: "LIBS-1 Incorrect implementation of several flash.geom.Matrix methods":http://jangaroo.myjetbrains.com/youtrack/issue/LIBS-1
+* *jooflash*: fix: "LIBS-2 flash.geom.Point uses x^2 when it means x*x":http://jangaroo.myjetbrains.com/youtrack/issue/LIBS-2
+* *jooflash*: fix: "LIBS-3 All display objects are unselectable, making it impossible to implement editable text fields":http://jangaroo.myjetbrains.com/youtrack/issue/LIBS-3
+
 *Version 0.9.7*
 
 12/20/2011
