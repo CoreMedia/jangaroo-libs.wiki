@@ -1,3 +1,15 @@
+*Version 0.9.11*
+
+02/24/2012
+
+Using Jangaroo Tools 0.9.11
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+0.9.11
+
+* *ckeditor*: update to CKEditor 3.6.2, (with patch for the @_source/styles/plugin.js@)
+* *jooflash*: fix: github issue #8 "type error":https://github.com/CoreMedia/jangaroo-libs/issues/8
+
+
 *Version 0.9.10*
 
 02/15/2012
