@@ -1,3 +1,18 @@
+*Version 0.9.14*
+
+04/13/2012
+
+Using Jangaroo Tools 0.9.14
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+0.9.14
+
+
+*Version 0.9.13*
+
+03/17/2012
+
+* *do not use*: incomplete and buggy patch to fix http://dev.ckeditor.com/ticket/7492
+
 *Version 0.9.12*
 
 03/16/2012
