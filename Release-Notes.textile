@@ -1,8 +1,21 @@
+*Version 0.9.10*
+
+02/15/2012
+
+Using Jangaroo Tools 0.9.10
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+0.9.10
+
+* *ext-js* / *ext-as*: update to Ext JS 3.4.0
+* *joounit*: various phantomjs-related fixes (see commits)
+
 *Version 0.9.9*
 
 01/10/2012
 
 Using Jangaroo Tools 0.9.9
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+0.9.9
 
 *Version 0.9.8*
 
