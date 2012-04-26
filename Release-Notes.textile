@@ -1,3 +1,11 @@
+*Version 0.9.15*
+
+04/26/2012
+
+Using Jangaroo Tools 0.9.15
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fixed+in+build%3A+0.9.15
+
 *Version 0.9.14*
 
 04/13/2012
