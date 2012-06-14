@@ -1,3 +1,13 @@
+*Version 2.0-preview-1*
+
+06/14/2012
+
+First preview release of next major Jangaroo version, using Jangaroo Tool 2.0-preview-1.
+Jangaroo's Ext JS repackaging has been "outsourced" to a "new github repository":https://github.com/CoreMedia/ext-js.
+All other pure JavaScript libraries have been removed, too, and will re-appear as separate repositories / artifacts.
+Experimental Sencha Touch 1 library has been removed and will re-appear for Sencha Touch 2.
+There will still be maintenance releases for 0.9.x, resulting in a 1.0 release.
+
 *Version 0.9.15*
 
 04/26/2012
