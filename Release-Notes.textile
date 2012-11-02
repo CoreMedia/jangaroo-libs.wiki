@@ -1,3 +1,34 @@
+*Version 2.0.2*
+
+11/01/2012
+
+Using Jangaroo Tools 2.0.1 (!)
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+2.0.2
+
+
+*Version 2.0.1*
+
+09/27/2012
+
+(Still) using Jangaroo Tools 2.0.0 (!)
+
+* fixed an ASDoc glitch that prevented documentation build
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+2.0.1
+
+
+*Version 2.0.0*
+
+09/26/2012
+
+Using Jangaroo Tools 2.0.0
+
+* Got rid of the "-preview" suffix. Jangaroo 2 is approved for use in production systems from now on! Jangaroo 1.0.0 release (still supporting the pre-Servlet-3 Maven build process) is to follow soon.
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+2.0.0
+
+
 *Version 2.0-preview-6*
 
 09/02/2012
