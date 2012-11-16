@@ -1,3 +1,23 @@
+*Version 1.0.0*
+
+11/16/2012
+
+Using Jangaroo Tools 1.0.0
+
+Although we already have a next major Jangaroo version, namely 2.0, the 1.0 release was still pending.
+Here it is! It accumulates all bug fixes and features from preceding 2.0 releases.
+Everybody should update their projects to Jangaroo 1.0.x (or 2.0.x, if you run Jangaroo in a Java Servlet 3 container).
+We will continue to provide bug fixes for both Jangaroo 1 and 2.
+
+JooFlash now supports the @cacheAsBitmap@ flag of DisplayObjects, even for the stage, resulting in
+direct canvas rendering (before, each DisplayObject was represented by a DOM node). This new mode is
+far more compatible to "real" Flash concerning rotation, scaling and more, so unless you are using many
+interactive elements like text fields or buttons, it is the recommended mode.
+Updates of the Open Source JooFlash examples will follow.
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+1.0.0
+
+
 *Version 2.0.2*
 
 11/01/2012
