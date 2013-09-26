@@ -1,3 +1,21 @@
+*Version 2.0.6*
+
+09/25/2013
+
+Using Jangaroo Tools 2.0.8
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+2.0.6
+
+
+*Version 2.0.5*
+
+07/19/2013
+
+Still using Jangaroo Tools 2.0.6
+
+* Corrected version number of CKEditor in POM description and "cherry-picked" a CKEditor fix for a
+  "bug with return key under IE10":http://dev.ckeditor.com/ticket/9719
+
 *Version 1.0.2*
 
 03/18/2013
