@@ -1,3 +1,19 @@
+*Version 2.0.7*
+
+03/10/2014
+
+Using Jangaroo Tools 2.0.9
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+2.0.7
+
+*Version 1.0.3*
+
+03/10/2014
+
+Using Jangaroo Tools 1.0.2
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+1.0.3
+
 *Version 2.0.6*
 
 09/25/2013
