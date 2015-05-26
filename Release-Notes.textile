@@ -1,6 +1,24 @@
+*Version 2.0.13*
+
+05/26/2015
+
+Using Jangaroo Tools 2.0.14
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+2.0.13
+
+*Version 2.0.12*
+
+03/24/2015
+
+Using Jangaroo Tools 2.0.13
+
+"Fixed CKEditor CSP violation":https://github.com/CoreMedia/jangaroo-libs/commit/2ec34e70dc49fcfbc5b8ed313b70568d4941e94f
+
 *Version 2.0.11*
 
 12/02/2014
+
+Using Jangaroo Tools 2.0.12
 
 "Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+2.0.11
 
