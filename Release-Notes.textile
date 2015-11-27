@@ -1,3 +1,9 @@
+*Version 2.0.15*
+
+11/27/2015
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+2.0.15
+
 *Version 2.0.14*
 
 08/18/2015
