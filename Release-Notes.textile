@@ -1,3 +1,9 @@
+*Version 4.0.38*
+
+01/21/2017
+
+First public release of Jangaroo 4 libraries.
+
 *Version 2.0.17*
 
 03/10/2016
