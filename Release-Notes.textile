@@ -1,3 +1,9 @@
+*Version 4.0.44*
+
+29/11/2017
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+4.0.44
+
 *Version 4.0.43*
 
 22/09/2017
