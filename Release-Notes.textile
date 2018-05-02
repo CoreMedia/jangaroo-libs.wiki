@@ -1,3 +1,11 @@
+*Version 4.0.46*
+
+30/04/2018
+
+Uses Jangaroo Tools 4.0.58
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+4.0.46
+
 *Version 4.0.45*
 
 12/01/2018
