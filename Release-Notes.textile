@@ -1,3 +1,11 @@
+*Version 4.0.489*
+
+19/12/2019
+
+Update CKEditor from 4.11.1 to 4.13.1.
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+4.0.49
+
 *Version 4.0.48*
 
 21/11/2018
