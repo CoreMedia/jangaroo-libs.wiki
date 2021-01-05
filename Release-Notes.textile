@@ -1,3 +1,21 @@
+*Version 4.0.55*
+
+05/01/2021
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+4.0.55
+
+*Version 4.0.54*
+
+05/11/2020
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+4.0.54
+
+*Version 4.0.53*
+
+30/10/2020
+
+"Fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/LIBS?q=Fix+versions%3A+4.0.53
+
 *Version 4.0.52*
 
 08/09/2020
